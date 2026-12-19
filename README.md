@@ -54,7 +54,7 @@ More on [ericjingryd.com](https://ericjingryd.com) and
 
 | Project | What it is |
 |---|---|
-| [learning-c-and-cs](https://github.com/tidynest/learning-c-and-cs) | My C23, algorithms and secure-coding curriculum, compiled with sanitisers and `-Werror`. |
+| [learning-c-and-cs](https://github.com/tidynest/learning-c-and-cs) | My C23, algorithms and secure-coding curriculum, compiled with sanitisers and `-Werror`. Scaffolding only so far. |
 
 ## Closed source
 

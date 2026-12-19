@@ -18,9 +18,9 @@ More on [ericjingryd.com](https://ericjingryd.com) and
 
 | Project | What it is |
 |---|---|
-| [linux-hardener](https://github.com/tidynest/linux-hardener) | Scans and hardens Linux systems, maps findings to ten compliance frameworks and rolls changes back from Ed25519-signed checkpoints. 2,300+ tests, six distributions, on the [AUR](https://aur.archlinux.org/packages/linux-hardener). |
+| [linux-hardener](https://github.com/tidynest/linux-hardener) | Scans and hardens Linux systems, maps findings to ten compliance frameworks and rolls changes back from Ed25519-signed checkpoints. 2,600+ tests, six distributions, on the [AUR](https://aur.archlinux.org/packages/linux-hardener). |
 | [raven-nest-mcp](https://github.com/tidynest/raven-nest-mcp) | MCP server that gives AI assistants controlled access to 22 security tools behind six safety layers. Listed in the official MCP Registry. |
-| [raven-nest-client](https://github.com/tidynest/raven-nest-client) | TypeScript and Bun client for it, with 112 tests. |
+| [raven-nest-client](https://github.com/tidynest/raven-nest-client) | TypeScript and Bun client for it, with 136 tests. |
 | [security_toolkit](https://github.com/tidynest/security_toolkit) | CLI for password checks, file hashing and TCP port scans. |
 
 ### Systems
@@ -60,5 +60,5 @@ More on [ericjingryd.com](https://ericjingryd.com) and
 
 | Project | What it is |
 |---|---|
-| [Hamnkapten](https://ericjingryd.com/projects?project=hamnkapten) | Sauna booking system for the Gothenburg boatyard where I work. Guests book in a Leptos web app and staff run the schedule from a Slint desktop admin. A PostgreSQL exclusion constraint rules out double bookings. 14 crates around an axum API, 1,100+ tests. In development. |
-| [Constraint engine](https://ericjingryd.com/projects?project=constraint-engine) | Constraint-satisfaction solver in Rust behind an Actix-web service. AC-3 propagation, MRV and LCV heuristics, parallel backtracking over bitset domains. Median solve time cut from 42 s to 140 ms, 1,000+ tests. |
+| [Hamnkapten](https://ericjingryd.com/projects?project=hamnkapten) | Sauna booking system for the Gothenburg boatyard where I work. Guests book in a Leptos web app and staff run the schedule from a Slint desktop admin. A PostgreSQL exclusion constraint rules out double bookings. 15 crates around an axum API, 2,500+ tests. In production since September 2026. |
+| [Constraint engine](https://ericjingryd.com/projects?project=constraint-engine) | Constraint-satisfaction solver in Rust behind an Actix-web service. AC-3 propagation, MRV and LCV heuristics, parallel backtracking over bitset domains. Median solve time cut from 42 s to 140 ms, 1,500+ tests. |
